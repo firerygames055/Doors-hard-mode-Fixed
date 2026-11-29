@@ -122,9 +122,9 @@ require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("
 wait(4)
 require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("Fixed by noob_playzz", true)
 wait(4)
-require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("Credits to to Jun for the guiding light candle and StovenChaos for old seek", true)
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("I now yall missed this mode", true)
 wait(4)
-require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("I know yall missed this mode especially the old version", true)
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("Are oranges called oranges because they are orange, or is orange called orange because oranges are orange?", true)
 
 ---====== define S_load ======---
 local function s_Load(targetUrl)
