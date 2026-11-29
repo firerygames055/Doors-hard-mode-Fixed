@@ -6,6 +6,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-
 task.spawn(function()
 loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Hard%20mode%20info"))()
 end)
+---====== load the sign text in chat script ======---
+loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Sign%20text%20in%20chat"))()
 --Load Map Floor 2
 task.spawn(function()
     loadstring(game:HttpGet("https://raw.githubusercontent.com/trungdepth-dot/Floor-2/refs/heads/main/Floor-2-mapp"))()
