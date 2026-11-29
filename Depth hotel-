@@ -110,8 +110,8 @@ entity.Debug.OnDeath = function(entityTable)
 	image.Parent = gui
 
 	-- 🔊 GITHUB SOUND (YOUR ORIGINAL SYSTEM, BUT SAFE)
-	local url = "https://github.com/reboundplayz/doors-crazy-mode-stuff/raw/refs/heads/main/Project%20Name%204.mp3"
-	local file = "smilerjumpscare.mp3"
+	local url = "https://github.com/firerygames055/Doors-hard-mode-Fixed/raw/refs/heads/main/Depth%20jumpscare.mp3"
+	local file = "depthjumpscare.mp3"
 
 	if not isfile(file) then
 		writefile(file, game:HttpGet(url))
