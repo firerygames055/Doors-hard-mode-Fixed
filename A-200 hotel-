@@ -44,7 +44,7 @@ local entity = Spawner.createEntity({
             },
             Flashing = {
                 true, -- Flash background color
-                Color3.fromRGB(255, 255, 255) -- Flash color
+                Color3.fromRGB(0, 0, 0) -- Flash color
             },
             Tease = {
                 false, -- Grow image before jumpscare
