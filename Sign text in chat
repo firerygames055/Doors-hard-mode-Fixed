@@ -3,9 +3,9 @@ local TextChatService = game:GetService("TextChatService")
 -- Messages printed in the Roblox chat when the hub finishes loading
 local CHAT_ANNOUNCE = true
 local CHAT_MESSAGES = {
-	"<b><font color='rgb(192, 54, 66)'>Doors hard mode ON.font></b>",
+	"<b><font color='rgb(192, 54, 66)'>Doors hard mode ON!</font></b>",
 	"<b><font color='rgb(192, 54, 66)'>By MuhammadGames (MuhammadGames#0017) and Volta (volta#2161)</font></b>",
-	"<b><font color='rgb(192, 54, 66)'>Fixed by noo_playzz</font></b>",
+	"<b><font color='rgb(192, 54, 66)'>Fixed by noob_playzz</font></b>",
 	"<b><font color='rgb(192, 54, 66)'>Credits to Jun and StovenChaos</font></b>",
 }
 
