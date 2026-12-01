@@ -1,4 +1,5 @@
-(190)
+---====== wait command ======---
+task.wait(190)
 ---====== load spawner ======---
 
 local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Random-stuff/refs/heads/main/OldSpawner.lua"))()
