@@ -6,10 +6,16 @@
       - Attacks are keyed to the *room number* (LatestRoom.Value).
       - Room numbers are server-driven and identical for every
         player in the run, even though Hotel- randomizes layout
-        per run. So every client running this script computes the
+        per run. Every client running this script computes the
         same attack list for the same room and fires it at the
         same room transition — on any map seed, any run.
       - No seed exchange required between players.
+
+    Tuning (this version):
+      Depth      : common, first possible room 3
+      Trauma P2  : first possible room 15
+      A-200      : first possible room 20
+      vhs!sans   : first possible room 25
 ]]
 
 -- ============================================================
@@ -63,47 +69,48 @@ end
 
 -- ============================================================
 -- 4. Which entities fire on room N (pure function of N)
+--    Tuned spawn rates — still fully deterministic.
 -- ============================================================
 local function attacksForRoom(room)
     local out = {}
 
-    -- Depth
+    -- Depth: common and early (first possible room 3)
     do
         local rng = roomRng(room, 1)
-        local period = rng(4, 10)
+        local period = rng(2, 4)              -- ~1 in 3 rooms on average
         local phase  = rng(0, period - 1)
         if room >= 3 and (room % period) == phase then
             table.insert(out, "Depth%20hotel-")
         end
     end
 
-    -- Trauma PHASE 2
+    -- Trauma PHASE 2: first possible room 15
     do
         local rng = roomRng(room, 2)
-        local period = rng(7, 12)
+        local period = rng(6, 9)              -- ~1 in 7.5 rooms on average
         local phase  = rng(0, period - 1)
-        if room >= 6 and (room % period) == phase then
+        if room >= 15 and (room % period) == phase then
             table.insert(out, "Trauma%20hotel-%20PHASE%202")
         end
     end
 
-    -- vhs!sans (rare)
+    -- A-200: first possible room 20
     do
-        local rng = roomRng(room, 3)
-        local period = rng(12, 20)
+        local rng = roomRng(room, 4)
+        local period = rng(9, 13)             -- ~1 in 11 rooms on average
         local phase  = rng(0, period - 1)
-        if room >= 10 and (room % period) == phase then
-            table.insert(out, "vhs!sans%20hotel-")
+        if room >= 20 and (room % period) == phase then
+            table.insert(out, "A-200%20hotel-")
         end
     end
 
-    -- A-200
+    -- vhs!sans: rare, first possible room 25
     do
-        local rng = roomRng(room, 4)
-        local period = rng(9, 15)
+        local rng = roomRng(room, 3)
+        local period = rng(14, 20)            -- ~1 in 17 rooms on average
         local phase  = rng(0, period - 1)
-        if room >= 8 and (room % period) == phase then
-            table.insert(out, "A-200%20hotel-")
+        if room >= 25 and (room % period) == phase then
+            table.insert(out, "vhs!sans%20hotel-")
         end
     end
 
@@ -238,9 +245,6 @@ end)
 
 -- ============================================================
 -- 10. Synchronized attack dispatch (Hotel-, any map seed)
---     Every client listens to LatestRoom, debounces, then fires
---     the pure-function-of-room attack list. Identical list on
---     every client -> synchronized spawns on every run.
 -- ============================================================
 task.spawn(function()
     local GameData = game.ReplicatedStorage:WaitForChild("GameData", 10)
