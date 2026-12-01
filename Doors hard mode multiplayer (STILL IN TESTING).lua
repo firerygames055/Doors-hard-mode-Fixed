@@ -1,6 +1,8 @@
 --[[
-    DOORS Hard Mode Legacy — Hotel- targeted, fully synced rewrite
-    NOT OFFICIAL. Client-side fan mod.
+    DOORS hard mode legacy
+    Made originally by muhhamad Games and Volta
+    fixed by noob_playzz (firerygames055)
+    This is not official it's just a fixed version
 
     Sync model:
       - Attacks are keyed to the *room number* (LatestRoom.Value).
@@ -11,7 +13,7 @@
         same room transition — on any map seed, any run.
       - No seed exchange required between players.
 
-    Tuning (this version):
+    Tuning:
       Depth      : common, first possible room 3
       Trauma P2  : first possible room 15
       A-200      : first possible room 20
