@@ -2,7 +2,7 @@
 task.wait(190)
 ---====== load spawner ======---
 
-local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Random-stuff/refs/heads/main/OldSpawner.lua"))()
+local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/OldSpawner/refs/heads/main/OldSpawner.lua"))()
 
 ---====== Create entity ======---
 
