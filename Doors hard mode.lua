@@ -1,0 +1,141 @@
+--- old seek
+task.spawn(function()
+local function findseek(seek)
+	if seek.Name == "SeekMoving" or seek.Name == "SeekMovingNewClone" then
+		task.wait(0.5)
+		local SeekRig = seek.SeekRig
+		local Figure = seek.Figure
+  	  SeekRig.Head.Eye.Decal.Texture = "rbxassetid://0"
+		for i,v in pairs(SeekRig:GetDescendants()) do
+			if v:IsA("BasePart") then
+				v.Transparency = 1
+			end
+			if v.Name == "StringCheese" then
+				v:Destroy()
+			end
+		end
+		Figure.Transparency = 0
+		Figure.Attachment.ParticleEmitter.Enabled = true
+	else
+		return
+	end
+end
+for i, seek in pairs(workspace:GetChildren()) do
+	findseek(seek)
+end
+workspace.ChildAdded:Connect(function(seek)
+	findseek(seek)
+end)
+end)
+
+--- sprint
+loadstring(game:HttpGet("https://raw.githubusercontent.com/MuhXd/DoorSuff/main/OtherSuff/Sprint"))()
+
+--- update log
+task.spawn(function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Hard%20mode%20info"))()
+end)
+
+--- floor 2 theme
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GmdRipper/hardcoreTest/refs/heads/main/Floor2ThemeForHardMode.lua"))()
+
+-- Doors hard mode activated text
+task.spawn(function()
+    local Players = game:GetService("Players")
+    local TweenService = game:GetService("TweenService")
+    local player = Players.LocalPlayer
+
+    local gui = Instance.new("ScreenGui")
+    gui.Name = "Floor2ActivatedText"
+    gui.ResetOnSpawn = false
+    gui.Parent = player:WaitForChild("PlayerGui")
+
+    local text = Instance.new("TextLabel")
+    text.Parent = gui
+    text.Size = UDim2.new(0, 500, 0, 40)
+    text.Position = UDim2.new(0.5, -250, 1, -60)
+    text.BackgroundTransparency = 1
+
+    text.Text = "Doors hard mode legacy succesfully executed! (THIS IS NOT OFFICIAL)"
+    text.Font = Enum.Font.Oswald
+    text.TextSize = 24
+    text.TextColor3 = Color3.fromRGB(0, 170, 255)
+    text.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+    text.TextStrokeTransparency = 0
+    text.TextTransparency = 0
+    text.TextXAlignment = Enum.TextXAlignment.Center
+    text.TextYAlignment = Enum.TextYAlignment.Center
+
+-- wait before fade out
+    task.wait(3)
+
+-- Fade out
+    local tween = TweenService:Create(
+        text,
+        TweenInfo.new(1.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+        { TextTransparency = 1, TextStrokeTransparency = 1 }
+    )
+    tween:Play()
+    tween.Completed:Wait()
+
+    gui:Destroy()
+end)
+
+---wait until room is changed to load the entities
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+
+--- define s_load before loading entities
+local function s_Load(targetUrl)
+    local ok, output = pcall(function() return game:HttpGet(targetUrl) end)
+    if ok and output and not output:match("404") then
+        local run = loadstring(output)
+        if run then pcall(run) end
+    end
+end
+
+--- load the entities
+task.spawn(function()
+    while true do
+        task.wait(140)
+        s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Depth%20hotel-")
+    end
+end)
+
+task.spawn(function()
+    while true do
+        task.wait(210)
+        s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Trauma%20hotel-%20PHASE%202")
+    end
+end)
+
+task.spawn(function()
+    while true do
+        task.wait(500)
+        s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/vhs!sans%20hotel-")
+    end
+end)
+
+task.spawn(function()
+    while true do
+        task.wait(550)
+        s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/A-200%20hotel-")
+    end
+end)
+
+--- load trauma's 1st face
+task.spawn(function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Trauma%20hotel-%20phase%201"))()
+end)
+
+--[[
+        hard mode activated text
+        it's at the bottom to check weather the entity loops are loaded only after the door is opened
+--]]
+
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("Doors hard mode active", true)
+wait(4)
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("OG mode made by Muhhamad games and Volta", true)
+wait(4)
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("Completely rewritten by noob_playzz but just like the original", true)
+wait(4)
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("Are oranges called oranges because they are orange, or is orange called orange because oranges are orange?", true)
