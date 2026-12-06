@@ -164,4 +164,4 @@ task.spawn(function()
     end
 end)
 ---====== load trauma's first face ======---
-loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Trauma%20Phase%201"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Trauma%20hotel-%20phase%201"))()
