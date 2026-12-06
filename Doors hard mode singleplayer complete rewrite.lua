@@ -126,7 +126,7 @@ end
 task.spawn(function()
     while true do
         task.wait(math.random(50, 150))
-        s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Depth%20hotel-")
+        s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Depth%20hotel-.lua")
     end
 end)
 
