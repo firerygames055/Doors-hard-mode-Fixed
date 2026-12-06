@@ -68,7 +68,21 @@ entity.Debug.OnEntitySpawned = function()
 end
 
 entity.Debug.OnEntityDespawned = function()
-    print("Entity despawned!")
+--- one time achievement lock
+    if workspace:GetAttribute("DepthAchievementExecuted") then
+    return
+end
+
+workspace:SetAttribute("DepthAchievementExecuted", true)
+--- load achievement giver
+local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/MuhXd/Models/main/RegularVynixu's%20Achievement%20Modifyer"))()
+--- display achievement
+achievementGiver({
+    Title = "Finally free",
+    Desc = "Encounter Depth",
+    Reason = "Survive Depth",
+    Image = "https://github.com/MuhXd/DoorSuff/blob/main/DoorsModes/Png.png?raw=true"
+})
 end
 
 entity.Debug.OnEntityStartMoving = function()
@@ -88,7 +102,15 @@ entity.Debug.OnLookAtEntity = function()
 end
 
 entity.Debug.OnDeath = function()
-    print("Player died to entity!")
+--- load achievement giver
+local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/MuhXd/Models/main/RegularVynixu's%20Achievement%20Modifyer"))()
+--- display achievement
+achievementGiver({
+    Title = "It's cold in here",
+    Desc = "The room is freezing...",
+    Reason = "Die to Depth",
+    Image = "https://github.com/MuhXd/DoorSuff/blob/main/DoorsModes/Png.png?raw=true"
+})
 end
 
 ---====== Run entity ======---
