@@ -6,7 +6,7 @@ local CHAT_MESSAGES = {
 	"<b><font color='rgb(192, 54, 66)'>Doors hard mode ON!</font></b>",
 	"<b><font color='rgb(192, 54, 66)'>By MuhammadGames (MuhammadGames#0017) and Volta (volta#2161)</font></b>",
 	"<b><font color='rgb(192, 54, 66)'>Fixed by noob_playzz</font></b>",
-	"<b><font color='rgb(192, 54, 66)'>Credits to Jun and StovenChaos</font></b>",
+	"<b><font color='rgb(192, 54, 66)'>Credits to Jun, StovenChaos and GMDRipper</font></b>",
 }
 
 -- This part actually puts the messages into the chat:
