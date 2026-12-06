@@ -44,7 +44,7 @@ task.spawn(function()
         lbl.TextWrapped = true
         lbl.TextXAlignment = Enum.TextXAlignment.Center
         lbl.TextYAlignment = Enum.TextYAlignment.Center
-        lbl.Text = "Doors hard mode updates=created a whole new spawner, now entities don't get stuck, changed entity spawnrates, now depth can spawn anywhere at any time, added the OG jumpscares"
+        lbl.Text = "Doors hard mode updates=created a whole new spawner, now entities don't get stuck, changed entity spawnrates, now depth can spawn anywhere at any time, added the OG jumpscares, added mutliplayer"
         lbl.Parent = frm
 
         local cls = Instance.new("TextButton")
