@@ -1,3 +1,32 @@
+--- hard mode updates
+task.spawn(function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Hard%20mode%20info"))()
+end)
+
+--- sign text in chat
+task.spawn(function()
+local TextChatService = game:GetService("TextChatService")
+
+-- chat messages
+local CHAT_ANNOUNCE = true
+local CHAT_MESSAGES = {
+	"<b><font color='rgb(192, 54, 66)'>Doors hard mode ON!</font></b>",
+	"<b><font color='rgb(192, 54, 66)'>By MuhammadGames (MuhammadGames#0017) and Volta (volta#2161)</font></b>",
+	"<b><font color='rgb(192, 54, 66)'>Fixed by noob_playzz</font></b>",
+	"<b><font color='rgb(192, 54, 66)'>Credits to Jun, StovenChaos and GmdRipper</font></b>",
+}
+
+-- This part puts the messages into the chat
+if CHAT_ANNOUNCE then
+	local textChannels = TextChatService:WaitForChild("TextChannels")
+	local generalChannel = textChannels:WaitForChild("RBXGeneral")
+	
+	for _, message in ipairs(CHAT_MESSAGES) do
+		generalChannel:DisplaySystemMessage(message)
+	end
+end
+end)
+
 --- old seek
 task.spawn(function()
 local function findseek(seek)
@@ -96,28 +125,28 @@ end
 --- load the entities
 task.spawn(function()
     while true do
-        task.wait(140)
+        task.wait(math.random(50, 150))
         s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Depth%20hotel-")
     end
 end)
 
 task.spawn(function()
     while true do
-        task.wait(210)
+        task.wait(math.random(200, 290))
         s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/Trauma%20hotel-%20PHASE%202")
     end
 end)
 
 task.spawn(function()
     while true do
-        task.wait(500)
+        task.wait(math.random(350, 500))
         s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/vhs!sans%20hotel-")
     end
 end)
 
 task.spawn(function()
     while true do
-        task.wait(550)
+        task.wait(math.random(350, 500))
         s_Load("https://raw.githubusercontent.com/firerygames055/Doors-hard-mode-Fixed/refs/heads/main/A-200%20hotel-")
     end
 end)
