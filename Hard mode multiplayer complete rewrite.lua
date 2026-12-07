@@ -19,7 +19,7 @@ do
     if gd.LatestRoom.Value > 0 then
         pcall(function()
             TextChatService:WaitForChild("TextChannels"):WaitForChild("RBXGeneral")
-                :DisplaySystemMessage("<b><font color='rgb(255,0,0)'>Hard Mode: load BEFORE door 1. Wait for next round.</font></b>")
+                :DisplaySystemMessage("<b><font color='rgb(255,0,0)'>Load script before door 1 or script won't sync</font></b>")
         end)
         return
     end
@@ -83,7 +83,7 @@ task.spawn(function()
         "<b><font color='rgb(192, 54, 66)'>By MuhammadGames (MuhammadGames#0017) and Volta (volta#2161)</font></b>",
         "<b><font color='rgb(192, 54, 66)'>Fixed by noob_playzz</font></b>",
         "<b><font color='rgb(192, 54, 66)'>Credits to Jun, StovenChaos and GmdRipper</font></b>",
-        "<b><font color='rgb(0, 255, 0)'>Multiplayer-Synced edition</font></b>",
+        "<b><font color='rgb(0, 255, 0)'>All clients synced according to the script</font></b>",
     }
     if CHAT_ANNOUNCE then
         local ok, channels = pcall(function()
