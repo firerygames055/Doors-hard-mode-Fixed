@@ -7,26 +7,26 @@ local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firer
 local entity = Spawner.createEntity({
     CustomName = "Trauma", -- Name shown on death screen
     Model = "https://github.com/firerygames055/Doors-hard-mode-Fixed/raw/refs/heads/main/Trauma.rbxm", -- GitHub .rbxm link or rbxassetid
-    Speed = 350, -- 100 = normal Rush speed
-    DelayTime = 7, -- Seconds before it starts moving
+    Speed = 600, -- 100 = normal Rush speed
+    DelayTime = 5, -- Seconds before it starts moving
     HeightOffset = 1, -- Raise or lower the model vertically
     CanKill = true, -- Set to false for harmless/hallucination entities
-    KillRange = 100, -- Studs away it can kill you
+    KillRange = 80, -- Studs away it can kill you
     BreakLights = true, -- Shatters lights in rooms it passes through
     BackwardsMovement = false, -- true = spawns in front and rushes backward
     FlickerLights = {
         true, -- Enabled
-        3 -- Flicker duration (seconds)
+        5 -- Flicker duration (seconds)
     },
     Cycles = {
         Min = 1, -- Minimum rebounds (1 = single pass like Rush)
         Max = 1, -- Maximum rebounds (set higher like 2-6 for Ambush-style)
-        WaitTime = 1 -- Pause time between rebounds (seconds)
+        WaitTime = 2 -- Pause time between rebounds (seconds)
     },
     CamShake = {
         true, -- Enabled
-        {5, 15, 0.1, 1}, -- {Magnitude, Roughness, FadeIn, FadeOut} (don't change if you don't know)
-        100 -- Max distance in studs to feel camera shake
+        {5.5, 50, 0.5, 2}, -- {Magnitude, Roughness, FadeIn, FadeOut} (don't change if you don't know)
+        100 -- Max distance to feel shake from entity to you
     },
     Jumpscare = {
         true, -- Enabled (set to true if you want a custom jumpscare)
