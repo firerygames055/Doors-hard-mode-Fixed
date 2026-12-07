@@ -74,15 +74,39 @@ entity.Debug.OnEntityDespawned = function()
 end
 
 workspace:SetAttribute("DepthAchievementExecuted", true)
+task.spawn(function()
+-- Achievement
+local DepthAchievement = {
+	Title = "Finnaly free",
+	Desc = "Encounter depth",
+	Reason = 'Survive depth',
+	Image = "https://github.com/MuhXd/DoorSuff/blob/main/DoorsModes/Png.png?raw=true",
+}
 --- load achievement giver
-local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/MuhXd/Models/main/RegularVynixu's%20Achievement%20Modifyer"))()
---- display achievement
-achievementGiver({
-    Title = "Finally free",
-    Desc = "Encounter Depth",
-    Reason = "Survive Depth",
-    Image = "https://github.com/MuhXd/DoorSuff/blob/main/DoorsModes/Png.png?raw=true"
-})
+local Achievements = loadstring(game:HttpGet("https://raw.githubusercontent.com/MuhXd/Models/main/RegularVynixu's%20Achievement%20Modifyer"))()
+
+-- debug achievement 
+local function AchievementsGet(Achievement)
+	Achievements.Get(Achievement)
+end
+local function GiveDepthAchievement()
+	if workspace:FindFirstChild("DepthAchievement") then
+		return
+	end
+	local success, err = pcall(function()
+		AchievementsGet(DepthAchievement)
+	end)
+	if not success then
+		warn("The Depth achievement error: " .. tostring(err))
+		return
+	end
+	local obtainedBadge = Instance.new("BoolValue")
+	obtainedBadge.Name = "DepthAchievement"
+	obtainedBadge.Value = true
+	obtainedBadge.Parent = workspace
+end
+task.spawn(GiveDepthAchievement)
+end)
 end
 
 entity.Debug.OnEntityStartMoving = function()
@@ -102,15 +126,39 @@ entity.Debug.OnLookAtEntity = function()
 end
 
 entity.Debug.OnDeath = function()
+task.spawn(function()
+-- Achievement
+local DepthAchievement = {
+	Title = "It's cold in here",
+	Desc = "The room is still freezing...",
+	Reason = 'Die to depth',
+	Image = "https://github.com/MuhXd/DoorSuff/blob/main/DoorsModes/Png.png?raw=true",
+}
 --- load achievement giver
-local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/MuhXd/Models/main/RegularVynixu's%20Achievement%20Modifyer"))()
---- display achievement
-achievementGiver({
-    Title = "It's cold in here",
-    Desc = "The room is freezing...",
-    Reason = "Die to Depth",
-    Image = "https://github.com/MuhXd/DoorSuff/blob/main/DoorsModes/Png.png?raw=true"
-})
+local Achievements = loadstring(game:HttpGet("https://raw.githubusercontent.com/MuhXd/Models/main/RegularVynixu's%20Achievement%20Modifyer"))()
+
+-- debug achievement 
+local function AchievementsGet(Achievement)
+	Achievements.Get(Achievement)
+end
+local function GiveDepthAchievement()
+	if workspace:FindFirstChild("DepthAchievement") then
+		return
+	end
+	local success, err = pcall(function()
+		AchievementsGet(DepthAchievement)
+	end)
+	if not success then
+		warn("The Depth achievement error: " .. tostring(err))
+		return
+	end
+	local obtainedBadge = Instance.new("BoolValue")
+	obtainedBadge.Name = "DepthAchievement"
+	obtainedBadge.Value = true
+	obtainedBadge.Parent = workspace
+end
+task.spawn(GiveDepthAchievement)
+end)
 end
 
 ---====== Run entity ======---
