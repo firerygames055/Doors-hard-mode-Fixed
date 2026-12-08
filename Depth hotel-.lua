@@ -6,7 +6,7 @@ local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firer
 
 local entity = Spawner.createEntity({
     CustomName = "Depth", -- Name shown on death screen
-    Model = "https://github.com/firerygames055/Doors-hard-mode-Fixed/raw/refs/heads/main/Depth.rbxm", -- GitHub .rbxm link or rbxassetid
+    Model = "https://github.com/firerygames055/Doors-hard-mode-Fixed/raw/refs/heads/main/Depth%20hard%20mode.rbxm", -- GitHub .rbxm link or rbxassetid
     Speed = 350, -- 100 = normal Rush speed
     DelayTime = 5, -- Seconds before it starts moving
     HeightOffset = 1, -- Raise or lower the model vertically
